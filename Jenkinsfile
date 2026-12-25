@@ -21,7 +21,7 @@ pipeline {
 
         stage('Deliver') {
             steps {
-                sh "python3 -m PyInstaller --onefile sources/add2vals.py"
+                sh "pyinstaller --onefile sources/add2vals.py"
             }
             post {
                 success {
